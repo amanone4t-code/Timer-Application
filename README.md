@@ -1,4 +1,4 @@
-# ⏱ Timer & Stopwatch
+# Timer & Stopwatch
 
 A sleek, premium **Timer & Stopwatch** web application built with React and Vite. Featuring a dark glassmorphism UI, fluid animations, and a pleasant audio alarm — all in one lightweight package.
 
